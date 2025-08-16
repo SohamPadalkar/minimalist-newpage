@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Aesthetic Minimal New Tab",
+  "description": "A minimal, beautiful new tab with time, quotes, to-dos, and notes.",
+  "version": "0.1.0",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"]
+}
